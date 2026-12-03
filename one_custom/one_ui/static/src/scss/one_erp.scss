@@ -1469,3 +1469,40 @@ a[href*="odoo.com"],
         font-size: 11px !important;
     }
 }
+
+/* ONE Business partner profile 20.0.1.50.0 */
+.o_form_view .one_partner_business_page {
+    --one-partner-border: #dce6ef;
+    --one-partner-surface: #fbfdff;
+}
+.o_form_view .one_partner_business_page .o_group {
+    gap: 18px;
+}
+.o_form_view .one_partner_business_page .o_inner_group {
+    padding: 14px 16px;
+    border: 1px solid var(--one-partner-border);
+    border-radius: 14px;
+    background: var(--one-partner-surface);
+}
+.o_form_view .one_partner_business_page .o_group_name {
+    color: #0b2b44;
+    font-weight: 820;
+}
+.o_form_view .one_partner_business_page .o_horizontal_separator {
+    margin-top: 20px;
+    color: #155b88;
+    font-weight: 850;
+}
+.o_form_view .one_partner_business_page .o_field_widget {
+    min-width: 0;
+}
+[dir="rtl"] .o_form_view .one_partner_business_page .o_inner_group,
+[dir="rtl"] .o_form_view .one_partner_business_page .o_group_name {
+    text-align: right;
+}
+@media (max-width: 700px) {
+    .o_form_view .one_partner_business_page .o_inner_group {
+        padding: 12px;
+        border-radius: 12px;
+    }
+}
