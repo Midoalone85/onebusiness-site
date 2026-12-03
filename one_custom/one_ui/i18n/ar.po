@@ -2036,3 +2036,43 @@ msgstr "مساحة العمل تستخدم قاعدة بيانات مؤقتة. �
 #: code:addons/one_ui/static/src/js/dashboard.js:0
 msgid "Unavailable"
 msgstr "غير متاح"
+
+# ONE Business partner profile
+msgid "ONE Business"
+msgstr "بيانات ONE للأعمال"
+
+msgid "Business Identity"
+msgstr "الهوية التجارية"
+
+msgid "Customer / Vendor Code"
+msgstr "كود العميل / المورد"
+
+msgid "Identification Type"
+msgstr "نوع المعرّف"
+
+msgid "Identification Number"
+msgstr "رقم المعرّف"
+
+msgid "Saudi National Address"
+msgstr "العنوان الوطني السعودي"
+
+msgid "Accounting Integration"
+msgstr "الربط المحاسبي"
+
+msgid "Customer Accounting"
+msgstr "محاسبة العميل"
+
+msgid "Receivable Account"
+msgstr "حساب المدين"
+
+msgid "Fiscal Position"
+msgstr "الوضع الضريبي"
+
+msgid "Vendor Accounting"
+msgstr "محاسبة المورد"
+
+msgid "Payable Account"
+msgstr "حساب الدائن"
+
+msgid "Vendor Payment Terms"
+msgstr "شروط سداد المورد"
