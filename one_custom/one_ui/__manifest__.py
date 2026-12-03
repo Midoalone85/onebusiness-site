@@ -1,6 +1,6 @@
 {
     "name": "ONE ERP Experience",
-    "version": "20.0.1.49.0",
+    "version": "20.0.1.50.0",
     "summary": "ONE ERP business workspace with fast unified dashboard intelligence, Decision Briefs, Ask ONE, 7-day trials, Saudi compliance and production-readiness safeguards",
     "author": "ONE Business",
     "license": "LGPL-3",
@@ -23,6 +23,7 @@
         "views/finance_report_views.xml",
         "views/approval_views.xml",
         "views/ask_one_views.xml",
+        "views/partner_business_views.xml",
         "report/journal_entry_report.xml",
         "report/financial_reports.xml",
         "report/partner_reports.xml",
