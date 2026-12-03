@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_one_partner_business_form" model="ir.ui.view">
+        <field name="name">res.partner.form.one.business</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="priority">80</field>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="ONE Business" name="one_business_profile" class="one_partner_business_page">
+                    <group col="2" class="one_partner_business_grid">
+                        <group string="Business Identity">
+                            <field name="ref" string="Customer / Vendor Code"/>
+                            <field name="vat" string="VAT Number"/>
+                            <field name="l10n_sa_edi_additional_identification_scheme" string="Identification Type"/>
+                            <field name="l10n_sa_edi_additional_identification_number" string="Identification Number"/>
+                        </group>
+                        <group string="Saudi National Address">
+                            <field name="street" string="Street"/>
+                            <field name="street2" string="District"/>
+                            <field name="l10n_sa_edi_building_number" string="Building Number"/>
+                            <field name="l10n_sa_edi_plot_identification" string="Additional Number"/>
+                            <field name="city" string="City"/>
+                            <field name="state_id" string="Region"/>
+                            <field name="zip" string="Postal Code"/>
+                            <field name="country_id" string="Country"/>
+                        </group>
+                    </group>
+
+                    <separator string="Accounting Integration"/>
+                    <group col="2" class="one_partner_accounting_grid">
+                        <group string="Customer Accounting">
+                            <field name="property_account_receivable_id" string="Receivable Account"/>
+                            <field name="property_account_position_id" string="Fiscal Position"/>
+                        </group>
+                        <group string="Vendor Accounting">
+                            <field name="property_account_payable_id" string="Payable Account"/>
+                            <field name="property_supplier_payment_term_id" string="Vendor Payment Terms"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>
